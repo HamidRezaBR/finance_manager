@@ -10,6 +10,7 @@ from .models import FinancialReport
 class FinancialReportType(DjangoObjectType):
     class Meta:
         model = FinancialReport
+        fields = '__all__'
 
 
 class GenerateReport(graphene.Mutation):

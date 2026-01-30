@@ -8,11 +8,13 @@ from .models import Transaction, Category
 class CategoryType(DjangoObjectType):
     class Meta:
         model = Category
+        fields = '__all__'
 
 
 class TransactionType(DjangoObjectType):
     class Meta:
         model = Transaction
+        fields = '__all__'
 
 
 class CreateCategory(graphene.Mutation):
